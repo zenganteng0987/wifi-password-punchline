@@ -1,7 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const line =
-  "My landlord's Wi-Fi password is 'RentIsDueOnTheFirst' — every login is a rent reminder I can't snooze.";
+const joke = [
+  "My ex set the Wi-Fi password to 'MoveOnAlready' —",
+  "I did, but my laptop still tries to reconnect at 2 a.m.",
+].join(" ");
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line + "\n", "utf8");
+writeFileSync("/output/entry.txt", `${joke}\n`, "utf8");
